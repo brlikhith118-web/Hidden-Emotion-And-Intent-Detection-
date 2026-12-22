@@ -1,0 +1,1613 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "System Administrator",
+      "username": "admin",
+      "email": "admin@sentimentai.com",
+      "role": "admin",
+      "passwordHash": "$2b$12$ERyS06/h2Gn2mKcLJxWvseb1VjWzRUJPxES1iylQCLAIYH7rwruCS",
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "usr_analyst",
+      "name": "Senior NLP Analyst",
+      "username": "analyst",
+      "email": "analyst@sentimentai.com",
+      "role": "analyst",
+      "passwordHash": "$2b$12$cd/OGqdD4JY3qL6a5T.OaeaCAjBKwGhQg9xhObpY3iGHtPuhA57ja",
+      "createdAt": "2026-01-15T00:00:00Z"
+    },
+    {
+      "id": "usr_demo",
+      "name": "Demo User",
+      "username": "demo",
+      "email": "demo@sentimentai.com",
+      "role": "user",
+      "passwordHash": "$2b$12$xI4/Y73va7IsjiewA.9HquTtOMF3AlOTYgJnhhWgNAWhtCd1JUihe",
+      "createdAt": "2026-02-01T00:00:00Z"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "doc_e87f32d5d5b6425f",
+      "document_id": "doc_e87f32d5d5b6425f",
+      "analysis_id": "analysis_doc_e87f32d5d5b6425f",
+      "document_hash": "sha256_36528175cfd27004",
+      "title": "Mixed Test",
+      "fileName": "Mixed Test",
+      "fileType": "text",
+      "pageCount": 1,
+      "wordCount": 60,
+      "originalText": "Scenario 1: Medical Clinic\n\nFor the past three months, persistent chest tightness and fatigue have disrupted my sleep. No diagnostic ECG has been ordered, and I am worried. I respectfully request an expedited cardiology appointment.\n\nScenario 2: Order Refund\n\nI bought an espresso machine that arrived with a cracked reservoir. Support ignored three emails. Please issue a full refund immediately.",
+      "modelVersion": "heid-hierarchical-v3.0",
+      "sections": [
+        {
+          "section_id": "sec_001",
+          "title": "Scenario 1: Medical Clinic",
+          "page_start": 1,
+          "page_end": 1,
+          "sentence_count": 3
+        },
+        {
+          "section_id": "sec_002",
+          "title": "Scenario 2: Order Refund",
+          "page_start": 1,
+          "page_end": 1,
+          "sentence_count": 3
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "scen_001",
+          "title": "Scenario 1: Medical Clinic",
+          "section_ids": [
+            "sec_001"
+          ],
+          "sentence_ids": [
+            "sent_00001",
+            "sent_00002",
+            "sent_00003"
+          ],
+          "page_numbers": [
+            1
+          ],
+          "word_count": 31,
+          "text": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep. No diagnostic ECG has been ordered, and I am worried. I respectfully request an expedited cardiology appointment.",
+          "boundary_confidence": 0.94,
+          "boundary_ambiguous": false,
+          "domain": "Medical & Healthcare",
+          "legacy_domain": "Medical & Health",
+          "domains": [
+            {
+              "domain": "Medical & Healthcare",
+              "confidence": 72.3,
+              "evidence": [
+                "chest tightness",
+                "fatigue",
+                "diagnostic",
+                "ecg",
+                "cardiology"
+              ],
+              "semantic_similarity": 0.043
+            }
+          ],
+          "domain_confidence": 72.3,
+          "main_events": [
+            "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+            "No diagnostic ECG has been ordered, and I am worried."
+          ],
+          "primary_intent": "Requesting an expedited cardiology appointment",
+          "secondary_intentions": [],
+          "immediate_requests": [
+            "I respectfully request an expedited cardiology appointment."
+          ],
+          "intermediate_objectives": [],
+          "actions_taken": [],
+          "obstacles_and_causes": [],
+          "final_desired_outcome": "I respectfully request an expedited cardiology appointment.",
+          "explicit_emotions": [
+            {
+              "emotion": "Anxiety",
+              "polarity": "negative",
+              "score": 5.21,
+              "sentence_ids": [
+                "sent_00001",
+                "sent_00002"
+              ],
+              "quotes": [
+                "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+                "No diagnostic ECG has been ordered, and I am worried."
+              ]
+            }
+          ],
+          "inferred_emotions": [
+            {
+              "emotion": "Heightened Vulnerability & Need for Clarity / Relief",
+              "cues": [
+                "persistent unresolved symptoms or strain",
+                "request for timely clarity"
+              ],
+              "sentence_ids": [
+                "sent_00001",
+                "sent_00002"
+              ],
+              "quotes": [
+                "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+                "No diagnostic ECG has been ordered, and I am worried."
+              ],
+              "uncertainty": "Low",
+              "alternatives": [
+                "Measured language may reflect deliberate composure rather than suppressed anger."
+              ]
+            }
+          ],
+          "dominant_emotion": "Anxiety",
+          "secondary_emotions": [],
+          "mixed_emotions": [],
+          "emotional_intensity": "High",
+          "overall_tone": "Concerned, Critical or Strained",
+          "sentiment_split": {
+            "positive": 0,
+            "neutral": 47,
+            "negative": 53
+          },
+          "emotion_confidence": 80.9,
+          "emotion_calibration": {
+            "raw_score": 74.0,
+            "calibrated_probability": 80.9,
+            "uncertainty_level": "Low",
+            "abstain": false,
+            "grounding_status": "verified"
+          },
+          "intent_confidence": 87.0,
+          "intent_calibration": {
+            "raw_score": 82.0,
+            "calibrated_probability": 87.0,
+            "uncertainty_level": "Low",
+            "abstain": false,
+            "grounding_status": "verified"
+          },
+          "emotion_transitions": [
+            {
+              "event_id": "scen_001_evt_01",
+              "sequence_index": 1,
+              "source_sentence_ids": [
+                "sent_00001"
+              ],
+              "temporal_marker": "For the past three months",
+              "explicit_emotion": "Anxiety",
+              "inferred_emotion": null,
+              "intent_or_subgoal": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+              "trigger_or_cause": "Contextual progression",
+              "action_or_response": "Narrative description / reflection",
+              "resulting_state": "Strained / problem-focused stance (Anxiety)",
+              "sentiment_score": -0.312,
+              "intensity": 44.0,
+              "supporting_evidence": [
+                {
+                  "sentence_id": "sent_00001",
+                  "quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+                  "page": 1
+                }
+              ]
+            },
+            {
+              "event_id": "scen_001_evt_02",
+              "sequence_index": 2,
+              "source_sentence_ids": [
+                "sent_00002"
+              ],
+              "temporal_marker": null,
+              "explicit_emotion": "Anxiety",
+              "inferred_emotion": null,
+              "intent_or_subgoal": "No diagnostic ECG has been ordered, and I am worried.",
+              "trigger_or_cause": "Contextual progression",
+              "action_or_response": "Narrative description / reflection",
+              "resulting_state": "Strained / problem-focused stance (Anxiety)",
+              "sentiment_score": -0.312,
+              "intensity": 44.0,
+              "supporting_evidence": [
+                {
+                  "sentence_id": "sent_00002",
+                  "quote": "No diagnostic ECG has been ordered, and I am worried.",
+                  "page": 1
+                }
+              ]
+            },
+            {
+              "event_id": "scen_001_evt_03",
+              "sequence_index": 3,
+              "source_sentence_ids": [
+                "sent_00003"
+              ],
+              "temporal_marker": null,
+              "explicit_emotion": "Neutral / Descriptive",
+              "inferred_emotion": null,
+              "intent_or_subgoal": "I respectfully request an expedited cardiology appointment.",
+              "trigger_or_cause": "Contextual progression",
+              "action_or_response": "Narrative description / reflection",
+              "resulting_state": "Measured / informational stance (Neutral / Descriptive)",
+              "sentiment_score": 0.0,
+              "intensity": 32.0,
+              "supporting_evidence": [
+                {
+                  "sentence_id": "sent_00003",
+                  "quote": "I respectfully request an expedited cardiology appointment.",
+                  "page": 1
+                }
+              ]
+            }
+          ],
+          "hidden_vs_expressed": {
+            "scenario_id": "scen_001",
+            "expressedEmotion": "Anxiety",
+            "expressedKeywords": [
+              "respectfully"
+            ],
+            "expressedEvidence": [
+              "I respectfully request an expedited cardiology appointment."
+            ],
+            "possibleHiddenEmotion": "Heightened Vulnerability & Need for Clarity / Relief",
+            "hiddenEvidence": [
+              "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+              "No diagnostic ECG has been ordered, and I am worried."
+            ],
+            "exactSupportingSentences": [
+              {
+                "sentence_id": "sent_00001",
+                "quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+                "page": 1
+              },
+              {
+                "sentence_id": "sent_00002",
+                "quote": "No diagnostic ECG has been ordered, and I am worried.",
+                "page": 1
+              }
+            ],
+            "contextualCues": [
+              "persistent unresolved symptoms or strain",
+              "request for timely clarity"
+            ],
+            "hiddenEvidenceSufficient": true,
+            "emotionalIntensity": "High",
+            "confidenceLevel": "High",
+            "uncertaintyLevel": "Low",
+            "calibratedConfidence": 80.3,
+            "hasContradiction": false,
+            "contradictionLabel": "No strong emotional contradiction detected (Aligned Concern).",
+            "contradictionAnalysis": "Measured phrasing accompanies explicit situational strain; contextual cues point toward vulnerability or urgency rather than contradiction.",
+            "alternativeInterpretations": [
+              "Measured language may reflect deliberate composure rather than suppressed anger."
+            ],
+            "evidenceSentences": [
+              "I respectfully request an expedited cardiology appointment.",
+              "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+              "No diagnostic ECG has been ordered, and I am worried."
+            ],
+            "interpretationNote": "Hidden emotions are probabilistic interpretations of contextual and behavioral cues, not objectively verified psychological facts."
+          },
+          "emotion_cause": {
+            "detectedEmotion": "Anxiety",
+            "cause": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+            "trigger": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+            "evidence": "\"For the past three months, persistent chest tightness and fatigue have disrupted my sleep.\"",
+            "sentence_id": "sent_00001",
+            "intensity": "High",
+            "detailedReasoning": "Anxiety in scen_001 is grounded in: For the past three months, persistent chest tightness and fatigue have disrupted my sleep..",
+            "isTraceableToDocument": true,
+            "sentenceBreakdown": [
+              {
+                "sentence": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+                "sentence_id": "sent_00001",
+                "detectedSignal": "Direct emotional expression",
+                "emotionLabel": "Anxiety",
+                "isCause": true,
+                "isTrigger": false
+              },
+              {
+                "sentence": "No diagnostic ECG has been ordered, and I am worried.",
+                "sentence_id": "sent_00002",
+                "detectedSignal": "Direct emotional expression",
+                "emotionLabel": "Anxiety",
+                "isCause": true,
+                "isTrigger": false
+              },
+              {
+                "sentence": "I respectfully request an expedited cardiology appointment.",
+                "sentence_id": "sent_00003",
+                "detectedSignal": "Contextual narrative statement",
+                "emotionLabel": "Neutral",
+                "isCause": false,
+                "isTrigger": false
+              }
+            ]
+          },
+          "supporting_sentences": [
+            {
+              "sentence_id": "sent_00001",
+              "section_id": "sec_001",
+              "page": 1,
+              "quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep."
+            },
+            {
+              "sentence_id": "sent_00002",
+              "section_id": "sec_001",
+              "page": 1,
+              "quote": "No diagnostic ECG has been ordered, and I am worried."
+            },
+            {
+              "sentence_id": "sent_00003",
+              "section_id": "sec_001",
+              "page": 1,
+              "quote": "I respectfully request an expedited cardiology appointment."
+            }
+          ],
+          "evidence_records": [
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_001",
+              "section_id": "sec_001",
+              "sentence_id": "sent_00001",
+              "exact_quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+              "source_offsets": {
+                "start": 28,
+                "end": 118,
+                "page": 1
+              },
+              "domain": "Medical & Healthcare",
+              "task_type": "supporting_evidence",
+              "prediction": "Anxiety",
+              "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+              "confidence": 80.9,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            },
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_001",
+              "section_id": "sec_001",
+              "sentence_id": "sent_00002",
+              "exact_quote": "No diagnostic ECG has been ordered, and I am worried.",
+              "source_offsets": {
+                "start": 119,
+                "end": 172,
+                "page": 1
+              },
+              "domain": "Medical & Healthcare",
+              "task_type": "supporting_evidence",
+              "prediction": "Anxiety",
+              "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+              "confidence": 80.9,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            },
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_001",
+              "section_id": "sec_001",
+              "sentence_id": "sent_00003",
+              "exact_quote": "I respectfully request an expedited cardiology appointment.",
+              "source_offsets": {
+                "start": 173,
+                "end": 232,
+                "page": 1
+              },
+              "domain": "Medical & Healthcare",
+              "task_type": "supporting_evidence",
+              "prediction": "Anxiety",
+              "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+              "confidence": 80.9,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            },
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_001",
+              "section_id": "sec_001",
+              "sentence_id": "sent_00003",
+              "exact_quote": "I respectfully request an expedited cardiology appointment.",
+              "source_offsets": {
+                "start": 173,
+                "end": 232,
+                "page": 1
+              },
+              "domain": "Medical & Healthcare",
+              "task_type": "intent",
+              "prediction": "Requesting an expedited cardiology appointment",
+              "explanation": "Sentence containing primary request, goal, or action supporting inferred intent.",
+              "confidence": 87.0,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            },
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_001",
+              "section_id": "sec_001",
+              "sentence_id": "sent_00001",
+              "exact_quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+              "source_offsets": {
+                "start": 28,
+                "end": 118,
+                "page": 1
+              },
+              "domain": "Medical & Healthcare",
+              "task_type": "emotion_cause",
+              "prediction": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+              "explanation": "Sentence containing causal / trigger expression for detected emotion.",
+              "confidence": 80.9,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            },
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_001",
+              "section_id": "sec_001",
+              "sentence_id": "sent_00001",
+              "exact_quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+              "source_offsets": {
+                "start": 28,
+                "end": 118,
+                "page": 1
+              },
+              "domain": "Medical & Healthcare",
+              "task_type": "hidden_emotion",
+              "prediction": "Heightened Vulnerability & Need for Clarity / Relief",
+              "explanation": "Measured phrasing accompanies explicit situational strain; contextual cues point toward vulnerability or urgency rather than contradiction.",
+              "confidence": 80.3,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            },
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_001",
+              "section_id": "sec_001",
+              "sentence_id": "sent_00002",
+              "exact_quote": "No diagnostic ECG has been ordered, and I am worried.",
+              "source_offsets": {
+                "start": 119,
+                "end": 172,
+                "page": 1
+              },
+              "domain": "Medical & Healthcare",
+              "task_type": "hidden_emotion",
+              "prediction": "Heightened Vulnerability & Need for Clarity / Relief",
+              "explanation": "Measured phrasing accompanies explicit situational strain; contextual cues point toward vulnerability or urgency rather than contradiction.",
+              "confidence": 80.3,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            }
+          ],
+          "grounding_score": 100.0,
+          "warnings": []
+        },
+        {
+          "scenario_id": "scen_002",
+          "title": "Scenario 2: Order Refund",
+          "section_ids": [
+            "sec_002"
+          ],
+          "sentence_ids": [
+            "sent_00004",
+            "sent_00005",
+            "sent_00006"
+          ],
+          "page_numbers": [
+            1
+          ],
+          "word_count": 21,
+          "text": "I bought an espresso machine that arrived with a cracked reservoir. Support ignored three emails. Please issue a full refund immediately.",
+          "boundary_confidence": 0.94,
+          "boundary_ambiguous": false,
+          "domain": "Other / Unknown",
+          "legacy_domain": "General Communication",
+          "domains": [
+            {
+              "domain": "Other / Unknown",
+              "confidence": 42.0,
+              "evidence": []
+            }
+          ],
+          "domain_confidence": 42.0,
+          "main_events": [
+            "I bought an espresso machine that arrived with a cracked reservoir.",
+            "Support ignored three emails."
+          ],
+          "primary_intent": "Requesting issue a full refund immediately",
+          "secondary_intentions": [],
+          "immediate_requests": [
+            "Please issue a full refund immediately."
+          ],
+          "intermediate_objectives": [],
+          "actions_taken": [],
+          "obstacles_and_causes": [],
+          "final_desired_outcome": "Please issue a full refund immediately.",
+          "explicit_emotions": [
+            {
+              "emotion": "Concern",
+              "polarity": "negative",
+              "score": 1.75,
+              "sentence_ids": [
+                "sent_00006"
+              ],
+              "quotes": [
+                "Please issue a full refund immediately."
+              ]
+            }
+          ],
+          "inferred_emotions": [],
+          "dominant_emotion": "Concern",
+          "secondary_emotions": [],
+          "mixed_emotions": [],
+          "emotional_intensity": "Moderate",
+          "overall_tone": "Concerned, Critical or Strained",
+          "sentiment_split": {
+            "positive": 0,
+            "neutral": 47,
+            "negative": 53
+          },
+          "emotion_confidence": 52.4,
+          "emotion_calibration": {
+            "raw_score": 56.8,
+            "calibrated_probability": 52.4,
+            "uncertainty_level": "Moderate",
+            "abstain": false,
+            "grounding_status": "verified"
+          },
+          "intent_confidence": 87.0,
+          "intent_calibration": {
+            "raw_score": 82.0,
+            "calibrated_probability": 87.0,
+            "uncertainty_level": "Low",
+            "abstain": false,
+            "grounding_status": "verified"
+          },
+          "emotion_transitions": [
+            {
+              "event_id": "scen_002_evt_01",
+              "sequence_index": 1,
+              "source_sentence_ids": [
+                "sent_00004"
+              ],
+              "temporal_marker": null,
+              "explicit_emotion": "Neutral / Descriptive",
+              "inferred_emotion": null,
+              "intent_or_subgoal": "I bought an espresso machine that arrived with a cracked reservoir.",
+              "trigger_or_cause": "Contextual progression",
+              "action_or_response": "Narrative description / reflection",
+              "resulting_state": "Strained / problem-focused stance (Neutral / Descriptive)",
+              "sentiment_score": -0.312,
+              "intensity": 44.0,
+              "supporting_evidence": [
+                {
+                  "sentence_id": "sent_00004",
+                  "quote": "I bought an espresso machine that arrived with a cracked reservoir.",
+                  "page": 1
+                }
+              ]
+            },
+            {
+              "event_id": "scen_002_evt_02",
+              "sequence_index": 2,
+              "source_sentence_ids": [
+                "sent_00005"
+              ],
+              "temporal_marker": null,
+              "explicit_emotion": "Neutral / Descriptive",
+              "inferred_emotion": null,
+              "intent_or_subgoal": "Support ignored three emails.",
+              "trigger_or_cause": "Contextual progression",
+              "action_or_response": "Narrative description / reflection",
+              "resulting_state": "Strained / problem-focused stance (Neutral / Descriptive)",
+              "sentiment_score": -0.312,
+              "intensity": 44.0,
+              "supporting_evidence": [
+                {
+                  "sentence_id": "sent_00005",
+                  "quote": "Support ignored three emails.",
+                  "page": 1
+                }
+              ]
+            },
+            {
+              "event_id": "scen_002_evt_03",
+              "sequence_index": 3,
+              "source_sentence_ids": [
+                "sent_00006"
+              ],
+              "temporal_marker": null,
+              "explicit_emotion": "Concern",
+              "inferred_emotion": null,
+              "intent_or_subgoal": "Please issue a full refund immediately.",
+              "trigger_or_cause": "Contextual progression",
+              "action_or_response": "Narrative description / reflection",
+              "resulting_state": "Measured / informational stance (Concern)",
+              "sentiment_score": 0.0,
+              "intensity": 32.0,
+              "supporting_evidence": [
+                {
+                  "sentence_id": "sent_00006",
+                  "quote": "Please issue a full refund immediately.",
+                  "page": 1
+                }
+              ]
+            }
+          ],
+          "hidden_vs_expressed": {
+            "scenario_id": "scen_002",
+            "expressedEmotion": "Concern",
+            "expressedKeywords": [
+              "direct narrative expression"
+            ],
+            "expressedEvidence": [
+              "I bought an espresso machine that arrived with a cracked reservoir."
+            ],
+            "possibleHiddenEmotion": "Uncertain \u2014 insufficient contextual evidence to infer a distinct hidden emotion",
+            "hiddenEvidence": [],
+            "exactSupportingSentences": [],
+            "contextualCues": [],
+            "hiddenEvidenceSufficient": false,
+            "emotionalIntensity": "Low",
+            "confidenceLevel": "Low",
+            "uncertaintyLevel": "High",
+            "calibratedConfidence": 18.0,
+            "hasContradiction": false,
+            "contradictionLabel": "No strong emotional contradiction detected.",
+            "contradictionAnalysis": "Surface wording and contextual cues appear aligned; no clear emotional masking detected.",
+            "alternativeInterpretations": [
+              "Text may be purely informational or straightforwardly expressed with no distinct hidden emotion.",
+              "Insufficient behavioral or contrastive cues to support subtext inference reliably."
+            ],
+            "evidenceSentences": [
+              "I bought an espresso machine that arrived with a cracked reservoir."
+            ],
+            "interpretationNote": "Hidden emotions are probabilistic interpretations of contextual and behavioral cues, not objectively verified psychological facts."
+          },
+          "emotion_cause": {
+            "detectedEmotion": "Concern",
+            "cause": "I bought an espresso machine that arrived with a cracked reservoir.",
+            "trigger": "I bought an espresso machine that arrived with a cracked reservoir.",
+            "evidence": "\"I bought an espresso machine that arrived with a cracked reservoir.\"",
+            "sentence_id": "sent_00004",
+            "intensity": "Moderate",
+            "detailedReasoning": "Concern in scen_002 is grounded in: I bought an espresso machine that arrived with a cracked reservoir..",
+            "isTraceableToDocument": true,
+            "sentenceBreakdown": [
+              {
+                "sentence": "I bought an espresso machine that arrived with a cracked reservoir.",
+                "sentence_id": "sent_00004",
+                "detectedSignal": "Contextual narrative statement",
+                "emotionLabel": "Neutral",
+                "isCause": false,
+                "isTrigger": false
+              },
+              {
+                "sentence": "Support ignored three emails.",
+                "sentence_id": "sent_00005",
+                "detectedSignal": "Contextual narrative statement",
+                "emotionLabel": "Neutral",
+                "isCause": false,
+                "isTrigger": false
+              },
+              {
+                "sentence": "Please issue a full refund immediately.",
+                "sentence_id": "sent_00006",
+                "detectedSignal": "Direct emotional expression",
+                "emotionLabel": "Concern",
+                "isCause": true,
+                "isTrigger": false
+              }
+            ]
+          },
+          "supporting_sentences": [
+            {
+              "sentence_id": "sent_00004",
+              "section_id": "sec_002",
+              "page": 1,
+              "quote": "I bought an espresso machine that arrived with a cracked reservoir."
+            },
+            {
+              "sentence_id": "sent_00005",
+              "section_id": "sec_002",
+              "page": 1,
+              "quote": "Support ignored three emails."
+            },
+            {
+              "sentence_id": "sent_00006",
+              "section_id": "sec_002",
+              "page": 1,
+              "quote": "Please issue a full refund immediately."
+            }
+          ],
+          "evidence_records": [
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_002",
+              "section_id": "sec_002",
+              "sentence_id": "sent_00004",
+              "exact_quote": "I bought an espresso machine that arrived with a cracked reservoir.",
+              "source_offsets": {
+                "start": 260,
+                "end": 327,
+                "page": 1
+              },
+              "domain": "Other / Unknown",
+              "task_type": "supporting_evidence",
+              "prediction": "Concern",
+              "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+              "confidence": 52.4,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            },
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_002",
+              "section_id": "sec_002",
+              "sentence_id": "sent_00005",
+              "exact_quote": "Support ignored three emails.",
+              "source_offsets": {
+                "start": 328,
+                "end": 357,
+                "page": 1
+              },
+              "domain": "Other / Unknown",
+              "task_type": "supporting_evidence",
+              "prediction": "Concern",
+              "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+              "confidence": 52.4,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            },
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_002",
+              "section_id": "sec_002",
+              "sentence_id": "sent_00006",
+              "exact_quote": "Please issue a full refund immediately.",
+              "source_offsets": {
+                "start": 358,
+                "end": 397,
+                "page": 1
+              },
+              "domain": "Other / Unknown",
+              "task_type": "supporting_evidence",
+              "prediction": "Concern",
+              "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+              "confidence": 52.4,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            },
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_002",
+              "section_id": "sec_002",
+              "sentence_id": "sent_00006",
+              "exact_quote": "Please issue a full refund immediately.",
+              "source_offsets": {
+                "start": 358,
+                "end": 397,
+                "page": 1
+              },
+              "domain": "Other / Unknown",
+              "task_type": "intent",
+              "prediction": "Requesting issue a full refund immediately",
+              "explanation": "Sentence containing primary request, goal, or action supporting inferred intent.",
+              "confidence": 87.0,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            },
+            {
+              "document_id": "doc_e87f32d5d5b6425f",
+              "scenario_id": "scen_002",
+              "section_id": "sec_002",
+              "sentence_id": "sent_00004",
+              "exact_quote": "I bought an espresso machine that arrived with a cracked reservoir.",
+              "source_offsets": {
+                "start": 260,
+                "end": 327,
+                "page": 1
+              },
+              "domain": "Other / Unknown",
+              "task_type": "emotion_cause",
+              "prediction": "I bought an espresso machine that arrived with a cracked reservoir.",
+              "explanation": "Sentence containing causal / trigger expression for detected emotion.",
+              "confidence": 52.4,
+              "model_version": "heid-hierarchical-v3.0",
+              "grounding_status": "verified"
+            }
+          ],
+          "grounding_score": 100.0,
+          "warnings": [
+            "Domain evidence is limited; classified as Other / Unknown.",
+            "Insufficient behavioral/contrastive evidence to infer a distinct hidden emotion."
+          ]
+        }
+      ],
+      "synthesis": {
+        "detected_domains": [
+          "Medical & Healthcare",
+          "Other / Unknown"
+        ],
+        "domain_details": [
+          {
+            "domain": "Medical & Healthcare",
+            "confidence": 72.3,
+            "evidence": [
+              "chest tightness",
+              "fatigue",
+              "diagnostic",
+              "ecg",
+              "cardiology"
+            ],
+            "semantic_similarity": 0.043
+          },
+          {
+            "domain": "Other / Unknown",
+            "confidence": 42.0,
+            "evidence": []
+          }
+        ],
+        "scenario_count": 2,
+        "whole_document_summary": "Multi-scenario document containing 2 distinct scenarios across Medical & Healthcare, Other / Unknown. Scenario 1 (Medical & Healthcare): Requesting an expedited cardiology appointment [Emotion: Anxiety]; Scenario 2 (Other / Unknown): Requesting issue a full refund immediately [Emotion: Concern].",
+        "shared_themes": [
+          "Medical & Healthcare",
+          "Other / Unknown"
+        ],
+        "important_differences": [
+          "scen_001 (Scenario 1: Medical Clinic): Medical & Healthcare \u2014 Anxiety | Intent: Requesting an expedited cardiology appointment",
+          "scen_002 (Scenario 2: Order Refund): Other / Unknown \u2014 Concern | Intent: Requesting issue a full refund immediately"
+        ],
+        "overall_document_purpose": "Composite document spanning 2 scenarios: Requesting an expedited cardiology appointment | Requesting issue a full refund immediately",
+        "warnings": [
+          "[scen_002] Domain evidence is limited; classified as Other / Unknown.",
+          "[scen_002] Insufficient behavioral/contrastive evidence to infer a distinct hidden emotion."
+        ]
+      },
+      "domain": "Mixed Domains (Medical & Healthcare, Other / Unknown)",
+      "detected_domain": "Mixed Domains (Medical & Healthcare, Other / Unknown)",
+      "detected_domains": [
+        "Medical & Healthcare",
+        "Other / Unknown"
+      ],
+      "scenario_count": 2,
+      "detectedEmotion": "scen_001: Anxiety | scen_002: Concern",
+      "dominant_emotion": "scen_001: Anxiety | scen_002: Concern",
+      "explicit_emotions": [
+        {
+          "emotion": "Anxiety",
+          "polarity": "negative",
+          "score": 5.21,
+          "sentence_ids": [
+            "sent_00001",
+            "sent_00002"
+          ],
+          "quotes": [
+            "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+            "No diagnostic ECG has been ordered, and I am worried."
+          ]
+        },
+        {
+          "emotion": "Concern",
+          "polarity": "negative",
+          "score": 1.75,
+          "sentence_ids": [
+            "sent_00006"
+          ],
+          "quotes": [
+            "Please issue a full refund immediately."
+          ]
+        }
+      ],
+      "inferred_emotions": [
+        {
+          "emotion": "Heightened Vulnerability & Need for Clarity / Relief",
+          "cues": [
+            "persistent unresolved symptoms or strain",
+            "request for timely clarity"
+          ],
+          "sentence_ids": [
+            "sent_00001",
+            "sent_00002"
+          ],
+          "quotes": [
+            "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+            "No diagnostic ECG has been ordered, and I am worried."
+          ],
+          "uncertainty": "Low",
+          "alternatives": [
+            "Measured language may reflect deliberate composure rather than suppressed anger."
+          ]
+        }
+      ],
+      "secondary_emotions": [],
+      "mixedEmotions": [],
+      "mixed_emotions": [],
+      "emotionConfidence": 66.7,
+      "emotion_confidence": 66.7,
+      "hiddenEmotion": "scen_001: Heightened Vulnerability & Need for Clarity / Relief | scen_002: Uncertain \u2014 insufficient contextual evidence to infer a distinct hidden emotion",
+      "hidden_emotion": "scen_001: Heightened Vulnerability & Need for Clarity / Relief | scen_002: Uncertain \u2014 insufficient contextual evidence to infer a distinct hidden emotion",
+      "hiddenEmotionReasoning": "Measured phrasing accompanies explicit situational strain; contextual cues point toward vulnerability or urgency rather than contradiction.",
+      "overallTone": "Concerned, Critical or Strained",
+      "overall_tone": "Concerned, Critical or Strained",
+      "overallToneDesc": "Analyzed 2 scenario(s) across Medical & Healthcare, Other / Unknown.",
+      "sentimentSplit": {
+        "positive": 0,
+        "neutral": 47,
+        "negative": 53
+      },
+      "detectedIntent": "scen_001: Requesting an expedited cardiology appointment | scen_002: Requesting issue a full refund immediately",
+      "global_intent": "scen_001: Requesting an expedited cardiology appointment | scen_002: Requesting issue a full refund immediately",
+      "intentConfidence": 87.0,
+      "intent_confidence": 87.0,
+      "intentDecomposition": {
+        "globalIntent": "Requesting an expedited cardiology appointment",
+        "secondaryIntentions": [],
+        "intermediateObjectives": [
+          "Scenario progression milestones"
+        ],
+        "immediateRequests": [
+          "I respectfully request an expedited cardiology appointment."
+        ],
+        "supportingActions": [
+          "Narrative statement"
+        ],
+        "finalDesiredOutcome": "I respectfully request an expedited cardiology appointment."
+      },
+      "contextualFlowAnalysis": "Multi-scenario document containing 2 distinct scenarios across Medical & Healthcare, Other / Unknown. Scenario 1 (Medical & Healthcare): Requesting an expedited cardiology appointment [Emotion: Anxiety]; Scenario 2 (Other / Unknown): Requesting issue a full refund immediately [Emotion: Concern].",
+      "shortSummary": "Multi-scenario document containing 2 distinct scenarios across Medical & Healthcare, Other / Unknown. Scenario 1 (Medical & Healthcare): Requesting an expedited cardiology appointment [Emotion: Anxiety]; Scenario 2 (Other / Unknown): Requesting issue a full refund immediately [Emotion: Concern].",
+      "keySupportingSentences": [
+        "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+        "No diagnostic ECG has been ordered, and I am worried.",
+        "I respectfully request an expedited cardiology appointment.",
+        "I bought an espresso machine that arrived with a cracked reservoir.",
+        "Support ignored three emails.",
+        "Please issue a full refund immediately."
+      ],
+      "supportingEvidenceRefs": [
+        {
+          "sentence_id": "sent_00001",
+          "section_id": "sec_001",
+          "page": 1,
+          "quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep."
+        },
+        {
+          "sentence_id": "sent_00002",
+          "section_id": "sec_001",
+          "page": 1,
+          "quote": "No diagnostic ECG has been ordered, and I am worried."
+        },
+        {
+          "sentence_id": "sent_00003",
+          "section_id": "sec_001",
+          "page": 1,
+          "quote": "I respectfully request an expedited cardiology appointment."
+        },
+        {
+          "sentence_id": "sent_00004",
+          "section_id": "sec_002",
+          "page": 1,
+          "quote": "I bought an espresso machine that arrived with a cracked reservoir."
+        },
+        {
+          "sentence_id": "sent_00005",
+          "section_id": "sec_002",
+          "page": 1,
+          "quote": "Support ignored three emails."
+        },
+        {
+          "sentence_id": "sent_00006",
+          "section_id": "sec_002",
+          "page": 1,
+          "quote": "Please issue a full refund immediately."
+        }
+      ],
+      "evidenceRecords": [
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_001",
+          "section_id": "sec_001",
+          "sentence_id": "sent_00001",
+          "exact_quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+          "source_offsets": {
+            "start": 28,
+            "end": 118,
+            "page": 1
+          },
+          "domain": "Medical & Healthcare",
+          "task_type": "supporting_evidence",
+          "prediction": "Anxiety",
+          "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+          "confidence": 80.9,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_001",
+          "section_id": "sec_001",
+          "sentence_id": "sent_00002",
+          "exact_quote": "No diagnostic ECG has been ordered, and I am worried.",
+          "source_offsets": {
+            "start": 119,
+            "end": 172,
+            "page": 1
+          },
+          "domain": "Medical & Healthcare",
+          "task_type": "supporting_evidence",
+          "prediction": "Anxiety",
+          "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+          "confidence": 80.9,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_001",
+          "section_id": "sec_001",
+          "sentence_id": "sent_00003",
+          "exact_quote": "I respectfully request an expedited cardiology appointment.",
+          "source_offsets": {
+            "start": 173,
+            "end": 232,
+            "page": 1
+          },
+          "domain": "Medical & Healthcare",
+          "task_type": "supporting_evidence",
+          "prediction": "Anxiety",
+          "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+          "confidence": 80.9,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_001",
+          "section_id": "sec_001",
+          "sentence_id": "sent_00003",
+          "exact_quote": "I respectfully request an expedited cardiology appointment.",
+          "source_offsets": {
+            "start": 173,
+            "end": 232,
+            "page": 1
+          },
+          "domain": "Medical & Healthcare",
+          "task_type": "intent",
+          "prediction": "Requesting an expedited cardiology appointment",
+          "explanation": "Sentence containing primary request, goal, or action supporting inferred intent.",
+          "confidence": 87.0,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_001",
+          "section_id": "sec_001",
+          "sentence_id": "sent_00001",
+          "exact_quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+          "source_offsets": {
+            "start": 28,
+            "end": 118,
+            "page": 1
+          },
+          "domain": "Medical & Healthcare",
+          "task_type": "emotion_cause",
+          "prediction": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+          "explanation": "Sentence containing causal / trigger expression for detected emotion.",
+          "confidence": 80.9,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_001",
+          "section_id": "sec_001",
+          "sentence_id": "sent_00001",
+          "exact_quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+          "source_offsets": {
+            "start": 28,
+            "end": 118,
+            "page": 1
+          },
+          "domain": "Medical & Healthcare",
+          "task_type": "hidden_emotion",
+          "prediction": "Heightened Vulnerability & Need for Clarity / Relief",
+          "explanation": "Measured phrasing accompanies explicit situational strain; contextual cues point toward vulnerability or urgency rather than contradiction.",
+          "confidence": 80.3,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_001",
+          "section_id": "sec_001",
+          "sentence_id": "sent_00002",
+          "exact_quote": "No diagnostic ECG has been ordered, and I am worried.",
+          "source_offsets": {
+            "start": 119,
+            "end": 172,
+            "page": 1
+          },
+          "domain": "Medical & Healthcare",
+          "task_type": "hidden_emotion",
+          "prediction": "Heightened Vulnerability & Need for Clarity / Relief",
+          "explanation": "Measured phrasing accompanies explicit situational strain; contextual cues point toward vulnerability or urgency rather than contradiction.",
+          "confidence": 80.3,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_002",
+          "section_id": "sec_002",
+          "sentence_id": "sent_00004",
+          "exact_quote": "I bought an espresso machine that arrived with a cracked reservoir.",
+          "source_offsets": {
+            "start": 260,
+            "end": 327,
+            "page": 1
+          },
+          "domain": "Other / Unknown",
+          "task_type": "supporting_evidence",
+          "prediction": "Concern",
+          "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+          "confidence": 52.4,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_002",
+          "section_id": "sec_002",
+          "sentence_id": "sent_00005",
+          "exact_quote": "Support ignored three emails.",
+          "source_offsets": {
+            "start": 328,
+            "end": 357,
+            "page": 1
+          },
+          "domain": "Other / Unknown",
+          "task_type": "supporting_evidence",
+          "prediction": "Concern",
+          "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+          "confidence": 52.4,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_002",
+          "section_id": "sec_002",
+          "sentence_id": "sent_00006",
+          "exact_quote": "Please issue a full refund immediately.",
+          "source_offsets": {
+            "start": 358,
+            "end": 397,
+            "page": 1
+          },
+          "domain": "Other / Unknown",
+          "task_type": "supporting_evidence",
+          "prediction": "Concern",
+          "explanation": "Grounded scenario sentence supporting emotion/intent extraction.",
+          "confidence": 52.4,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_002",
+          "section_id": "sec_002",
+          "sentence_id": "sent_00006",
+          "exact_quote": "Please issue a full refund immediately.",
+          "source_offsets": {
+            "start": 358,
+            "end": 397,
+            "page": 1
+          },
+          "domain": "Other / Unknown",
+          "task_type": "intent",
+          "prediction": "Requesting issue a full refund immediately",
+          "explanation": "Sentence containing primary request, goal, or action supporting inferred intent.",
+          "confidence": 87.0,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        },
+        {
+          "document_id": "doc_e87f32d5d5b6425f",
+          "scenario_id": "scen_002",
+          "section_id": "sec_002",
+          "sentence_id": "sent_00004",
+          "exact_quote": "I bought an espresso machine that arrived with a cracked reservoir.",
+          "source_offsets": {
+            "start": 260,
+            "end": 327,
+            "page": 1
+          },
+          "domain": "Other / Unknown",
+          "task_type": "emotion_cause",
+          "prediction": "I bought an espresso machine that arrived with a cracked reservoir.",
+          "explanation": "Sentence containing causal / trigger expression for detected emotion.",
+          "confidence": 52.4,
+          "model_version": "heid-hierarchical-v3.0",
+          "grounding_status": "verified"
+        }
+      ],
+      "trajectory": [
+        {
+          "phase": "For the past three months",
+          "label": "scen_001: Anxiety",
+          "scenario_id": "scen_001",
+          "sentimentScore": -0.312,
+          "dominantEmotion": "Anxiety",
+          "inferredEmotion": null,
+          "intensity": 44.0,
+          "excerpt": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+          "supportingSentence": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+          "sentenceIds": [
+            "sent_00001"
+          ],
+          "isExplicit": true,
+          "causeOrShiftReason": "Contextual progression"
+        },
+        {
+          "phase": "scen_001 Step 2",
+          "label": "scen_001: Anxiety",
+          "scenario_id": "scen_001",
+          "sentimentScore": -0.312,
+          "dominantEmotion": "Anxiety",
+          "inferredEmotion": null,
+          "intensity": 44.0,
+          "excerpt": "No diagnostic ECG has been ordered, and I am worried.",
+          "supportingSentence": "No diagnostic ECG has been ordered, and I am worried.",
+          "sentenceIds": [
+            "sent_00002"
+          ],
+          "isExplicit": true,
+          "causeOrShiftReason": "Contextual progression"
+        },
+        {
+          "phase": "scen_001 Step 3",
+          "label": "scen_001: Neutral / Descriptive",
+          "scenario_id": "scen_001",
+          "sentimentScore": 0.0,
+          "dominantEmotion": "Neutral / Descriptive",
+          "inferredEmotion": null,
+          "intensity": 32.0,
+          "excerpt": "I respectfully request an expedited cardiology appointment.",
+          "supportingSentence": "I respectfully request an expedited cardiology appointment.",
+          "sentenceIds": [
+            "sent_00003"
+          ],
+          "isExplicit": false,
+          "causeOrShiftReason": "Contextual progression"
+        },
+        {
+          "phase": "scen_002 Step 1",
+          "label": "scen_002: Neutral / Descriptive",
+          "scenario_id": "scen_002",
+          "sentimentScore": -0.312,
+          "dominantEmotion": "Neutral / Descriptive",
+          "inferredEmotion": null,
+          "intensity": 44.0,
+          "excerpt": "I bought an espresso machine that arrived with a cracked reservoir.",
+          "supportingSentence": "I bought an espresso machine that arrived with a cracked reservoir.",
+          "sentenceIds": [
+            "sent_00004"
+          ],
+          "isExplicit": false,
+          "causeOrShiftReason": "Contextual progression"
+        },
+        {
+          "phase": "scen_002 Step 2",
+          "label": "scen_002: Neutral / Descriptive",
+          "scenario_id": "scen_002",
+          "sentimentScore": -0.312,
+          "dominantEmotion": "Neutral / Descriptive",
+          "inferredEmotion": null,
+          "intensity": 44.0,
+          "excerpt": "Support ignored three emails.",
+          "supportingSentence": "Support ignored three emails.",
+          "sentenceIds": [
+            "sent_00005"
+          ],
+          "isExplicit": false,
+          "causeOrShiftReason": "Contextual progression"
+        },
+        {
+          "phase": "scen_002 Step 3",
+          "label": "scen_002: Concern",
+          "scenario_id": "scen_002",
+          "sentimentScore": 0.0,
+          "dominantEmotion": "Concern",
+          "inferredEmotion": null,
+          "intensity": 32.0,
+          "excerpt": "Please issue a full refund immediately.",
+          "supportingSentence": "Please issue a full refund immediately.",
+          "sentenceIds": [
+            "sent_00006"
+          ],
+          "isExplicit": true,
+          "causeOrShiftReason": "Contextual progression"
+        }
+      ],
+      "emotion_trajectory": [
+        {
+          "phase": "For the past three months",
+          "label": "scen_001: Anxiety",
+          "scenario_id": "scen_001",
+          "sentimentScore": -0.312,
+          "dominantEmotion": "Anxiety",
+          "inferredEmotion": null,
+          "intensity": 44.0,
+          "excerpt": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+          "supportingSentence": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+          "sentenceIds": [
+            "sent_00001"
+          ],
+          "isExplicit": true,
+          "causeOrShiftReason": "Contextual progression"
+        },
+        {
+          "phase": "scen_001 Step 2",
+          "label": "scen_001: Anxiety",
+          "scenario_id": "scen_001",
+          "sentimentScore": -0.312,
+          "dominantEmotion": "Anxiety",
+          "inferredEmotion": null,
+          "intensity": 44.0,
+          "excerpt": "No diagnostic ECG has been ordered, and I am worried.",
+          "supportingSentence": "No diagnostic ECG has been ordered, and I am worried.",
+          "sentenceIds": [
+            "sent_00002"
+          ],
+          "isExplicit": true,
+          "causeOrShiftReason": "Contextual progression"
+        },
+        {
+          "phase": "scen_001 Step 3",
+          "label": "scen_001: Neutral / Descriptive",
+          "scenario_id": "scen_001",
+          "sentimentScore": 0.0,
+          "dominantEmotion": "Neutral / Descriptive",
+          "inferredEmotion": null,
+          "intensity": 32.0,
+          "excerpt": "I respectfully request an expedited cardiology appointment.",
+          "supportingSentence": "I respectfully request an expedited cardiology appointment.",
+          "sentenceIds": [
+            "sent_00003"
+          ],
+          "isExplicit": false,
+          "causeOrShiftReason": "Contextual progression"
+        },
+        {
+          "phase": "scen_002 Step 1",
+          "label": "scen_002: Neutral / Descriptive",
+          "scenario_id": "scen_002",
+          "sentimentScore": -0.312,
+          "dominantEmotion": "Neutral / Descriptive",
+          "inferredEmotion": null,
+          "intensity": 44.0,
+          "excerpt": "I bought an espresso machine that arrived with a cracked reservoir.",
+          "supportingSentence": "I bought an espresso machine that arrived with a cracked reservoir.",
+          "sentenceIds": [
+            "sent_00004"
+          ],
+          "isExplicit": false,
+          "causeOrShiftReason": "Contextual progression"
+        },
+        {
+          "phase": "scen_002 Step 2",
+          "label": "scen_002: Neutral / Descriptive",
+          "scenario_id": "scen_002",
+          "sentimentScore": -0.312,
+          "dominantEmotion": "Neutral / Descriptive",
+          "inferredEmotion": null,
+          "intensity": 44.0,
+          "excerpt": "Support ignored three emails.",
+          "supportingSentence": "Support ignored three emails.",
+          "sentenceIds": [
+            "sent_00005"
+          ],
+          "isExplicit": false,
+          "causeOrShiftReason": "Contextual progression"
+        },
+        {
+          "phase": "scen_002 Step 3",
+          "label": "scen_002: Concern",
+          "scenario_id": "scen_002",
+          "sentimentScore": 0.0,
+          "dominantEmotion": "Concern",
+          "inferredEmotion": null,
+          "intensity": 32.0,
+          "excerpt": "Please issue a full refund immediately.",
+          "supportingSentence": "Please issue a full refund immediately.",
+          "sentenceIds": [
+            "sent_00006"
+          ],
+          "isExplicit": true,
+          "causeOrShiftReason": "Contextual progression"
+        }
+      ],
+      "hiddenVsExpressed": {
+        "scenario_id": "scen_001",
+        "expressedEmotion": "Anxiety",
+        "expressedKeywords": [
+          "respectfully"
+        ],
+        "expressedEvidence": [
+          "I respectfully request an expedited cardiology appointment."
+        ],
+        "possibleHiddenEmotion": "Heightened Vulnerability & Need for Clarity / Relief",
+        "hiddenEvidence": [
+          "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+          "No diagnostic ECG has been ordered, and I am worried."
+        ],
+        "exactSupportingSentences": [
+          {
+            "sentence_id": "sent_00001",
+            "quote": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+            "page": 1
+          },
+          {
+            "sentence_id": "sent_00002",
+            "quote": "No diagnostic ECG has been ordered, and I am worried.",
+            "page": 1
+          }
+        ],
+        "contextualCues": [
+          "persistent unresolved symptoms or strain",
+          "request for timely clarity"
+        ],
+        "hiddenEvidenceSufficient": true,
+        "emotionalIntensity": "High",
+        "confidenceLevel": "High",
+        "uncertaintyLevel": "Low",
+        "calibratedConfidence": 80.3,
+        "hasContradiction": false,
+        "contradictionLabel": "No strong emotional contradiction detected (Aligned Concern).",
+        "contradictionAnalysis": "Measured phrasing accompanies explicit situational strain; contextual cues point toward vulnerability or urgency rather than contradiction.",
+        "alternativeInterpretations": [
+          "Measured language may reflect deliberate composure rather than suppressed anger."
+        ],
+        "evidenceSentences": [
+          "I respectfully request an expedited cardiology appointment.",
+          "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+          "No diagnostic ECG has been ordered, and I am worried."
+        ],
+        "interpretationNote": "Hidden emotions are probabilistic interpretations of contextual and behavioral cues, not objectively verified psychological facts."
+      },
+      "emotionCause": {
+        "detectedEmotion": "Anxiety",
+        "cause": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+        "trigger": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+        "evidence": "\"For the past three months, persistent chest tightness and fatigue have disrupted my sleep.\"",
+        "sentence_id": "sent_00001",
+        "intensity": "High",
+        "detailedReasoning": "Anxiety in scen_001 is grounded in: For the past three months, persistent chest tightness and fatigue have disrupted my sleep..",
+        "isTraceableToDocument": true,
+        "sentenceBreakdown": [
+          {
+            "sentence": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep.",
+            "sentence_id": "sent_00001",
+            "detectedSignal": "Direct emotional expression",
+            "emotionLabel": "Anxiety",
+            "isCause": true,
+            "isTrigger": false
+          },
+          {
+            "sentence": "No diagnostic ECG has been ordered, and I am worried.",
+            "sentence_id": "sent_00002",
+            "detectedSignal": "Direct emotional expression",
+            "emotionLabel": "Anxiety",
+            "isCause": true,
+            "isTrigger": false
+          },
+          {
+            "sentence": "I respectfully request an expedited cardiology appointment.",
+            "sentence_id": "sent_00003",
+            "detectedSignal": "Contextual narrative statement",
+            "emotionLabel": "Neutral",
+            "isCause": false,
+            "isTrigger": false
+          }
+        ]
+      },
+      "responseRecommendations": {
+        "situationSummary": {
+          "emotion": "Anxiety",
+          "intent": "Requesting an expedited cardiology appointment",
+          "emotionalIntensity": "High",
+          "mainCause": "For the past three months, persistent chest tightness and fatigue have disrupted my sleep."
+        },
+        "recommendations": [
+          {
+            "category": "Professional",
+            "title": "Structured Professional Response",
+            "responseScript": "We acknowledge receipt of your communication regarding requesting an expedited cardiology appointment. We have logged the details concerning for the past three months, persistent chest tightness and fatigue have disrupted my sleep. for priority review.",
+            "rationale": "Establishes clear accountability.",
+            "suggestedAction": "Assign owner and follow-up timeline.",
+            "tonePill": "Objective & Procedural"
+          },
+          {
+            "category": "Empathetic",
+            "title": "Validating Empathetic Response",
+            "responseScript": "We understand the anxiety surrounding for the past three months, persistent chest tightness and fatigue have disrupted my sleep. and take the documented concerns seriously.",
+            "rationale": "Validates emotion without generic boilerplate.",
+            "suggestedAction": "Acknowledge specific impact before procedural steps.",
+            "tonePill": "Empathetic & Reassuring"
+          },
+          {
+            "category": "Conflict Resolution",
+            "title": "Evidence-Based Remedy",
+            "responseScript": "We propose reviewing the documented records directly to implement a concrete, verifiable resolution without delay.",
+            "rationale": "Centers on concrete remedy.",
+            "suggestedAction": "Audit records and propose remedy.",
+            "tonePill": "Solution-Oriented"
+          },
+          {
+            "category": "Escalation",
+            "title": "Targeted Escalation",
+            "responseScript": "Given the high emotional intensity across 2 scenarios, route each unresolved item to an appropriate owner.",
+            "rationale": "Ensures appropriate oversight.",
+            "suggestedAction": "Route to designated reviewer.",
+            "tonePill": "Priority Oversight"
+          },
+          {
+            "category": "Clarification",
+            "title": "Targeted Clarification",
+            "responseScript": "Please confirm any additional dates, reference IDs, or supporting records needed to finalize resolution.",
+            "rationale": "Gathers missing details cleanly.",
+            "suggestedAction": "Collect targeted verification.",
+            "tonePill": "Targeted Inquiry"
+          }
+        ]
+      },
+      "confidenceCalibration": {
+        "emotionRawScore": 74.0,
+        "emotionCalibratedProb": 66.7,
+        "intentRawScore": 82.0,
+        "intentCalibratedProb": 87.0,
+        "uncertaintyLevel": "Low",
+        "calibrationNotes": [
+          "[scen_002] Domain evidence is limited; classified as Other / Unknown.",
+          "[scen_002] Insufficient behavioral/contrastive evidence to infer a distinct hidden emotion."
+        ]
+      },
+      "warnings": [
+        "[scen_002] Domain evidence is limited; classified as Other / Unknown.",
+        "[scen_002] Insufficient behavioral/contrastive evidence to infer a distinct hidden emotion."
+      ],
+      "keywords": [
+        "full",
+        "order",
+        "refund",
+        "scenario",
+        "three",
+        "appointment",
+        "arrived",
+        "been",
+        "bought",
+        "cardiology",
+        "chest",
+        "clinic",
+        "cracked",
+        "diagnostic",
+        "disrupted",
+        "emails",
+        "espresso",
+        "expedited",
+        "fatigue",
+        "ignored"
+      ],
+      "chunks": 2,
+      "grounding_score": 100.0,
+      "validation_status": "passed",
+      "validation_notes": [
+        "[scen_002] Domain evidence is limited; classified as Other / Unknown.",
+        "[scen_002] Insufficient behavioral/contrastive evidence to infer a distinct hidden emotion."
+      ],
+      "analysisMethod": "Hierarchical scenario-aware pipeline (heid-hierarchical-v3.0)",
+      "analyzedAt": "2026-12-22T16:00:18.399827+00:00",
+      "userId": "usr_1"
+    }
+  ]
+}

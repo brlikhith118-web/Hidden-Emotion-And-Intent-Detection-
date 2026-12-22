@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PROJECT SYNOPSIS - Hidden Emotion & Intent Detection</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background: #e2e8f0;
+      font-family: 'Times New Roman', Times, serif, 'Helvetica Neue', Arial;
+      color: #000;
+    }
+    .toolbar {
+      position: fixed;
+      top: 15px;
+      right: 25px;
+      z-index: 1000;
+      background: rgba(15, 23, 42, 0.9);
+      padding: 10px 18px;
+      border-radius: 30px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn-download {
+      background: #4f46e5;
+      color: #fff;
+      border: none;
+      padding: 10px 22px;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 20px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s;
+      text-decoration: none;
+    }
+    .btn-download:hover {
+      background: #4338ca;
+    }
+    .page-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 0 60px 0;
+      gap: 25px;
+    }
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: #fff;
+      padding: 14mm 15mm;
+      position: relative;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    }
+    /* Outer border matching the sample PDF */
+    .border-frame {
+      width: 100%;
+      height: 100%;
+      border: 1.5px solid #000;
+      padding: 14mm 15mm;
+      display: flex;
+      flex-direction: column;
+    }
+    h1.title-main {
+      text-align: center;
+      font-size: 16pt;
+      font-weight: bold;
+      margin: 0 0 6pt 0;
+      letter-spacing: 0.5px;
+    }
+    h2.title-sub {
+      text-align: center;
+      font-size: 13pt;
+      font-weight: bold;
+      margin: 0 0 16pt 0;
+    }
+    h3.section-heading {
+      font-size: 12pt;
+      font-weight: bold;
+      margin: 10pt 0 4pt 0;
+    }
+    p.para-text {
+      font-size: 10.5pt;
+      line-height: 1.35;
+      text-align: justify;
+      margin: 0 0 6pt 0;
+    }
+    ul.bullet-list {
+      margin: 2pt 0 6pt 0;
+      padding-left: 22px;
+    }
+    ul.bullet-list li {
+      font-size: 10.5pt;
+      line-height: 1.35;
+      margin-bottom: 4pt;
+      text-align: justify;
+    }
+    .wf-highlight {
+      font-weight: bold;
+      line-height: 1.35;
+    }
+    @media print {
+      body {
+        background: transparent;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page-container {
+        padding: 0;
+        gap: 0;
+      }
+      .page {
+        width: 210mm;
+        height: 297mm;
+        box-shadow: none;
+        page-break-after: always;
+        break-after: page;
+        margin: 0;
+        padding: 12mm 14mm;
+      }
+      .border-frame {
+        border: 1.5px solid #000;
+        padding: 12mm 14mm;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <span style="color: #cbd5e1; font-size: 13px; font-family: sans-serif;">Save as PDF (Ctrl + P)</span>
+    <button class="btn-download" onclick="window.print()">
+      <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+        <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+        <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+      </svg>
+      Download / Print PDF
+    </button>
+  </div>
+
+  <div class="page-container">
+
+    <!-- ==================== PAGE 1 ==================== -->
+    <div class="page">
+      <div class="border-frame">
+        <h1 class="title-main">PROJECT SYNOPSIS</h1>
+        <h2 class="title-sub">Title: Hidden Emotion &amp; Intent Detection from Long Documents using NLP</h2>
+
+        <h3 class="section-heading">1. Abstract</h3>
+        <p class="para-text">
+          Understanding implicit human psychology and underlying motivations from lengthy textual narratives is a major 
+          challenge in Natural Language Processing (NLP). Traditional sentiment analysis systems operate on short, isolated 
+          sentences and reduce complex emotional nuances to binary polarity or shallow keyword matching. This project develops an 
+          end-to-end web-based AI system for <b>Hidden Emotion &amp; Intent Detection from Long Documents</b> (such as academic 
+          retrospectives, employee payroll disputes, clinical medical narratives, and customer grievances). Users can upload and 
+          manage long-form documents in PDF, DOCX, or TXT formats, or directly analyze pasted text. The system extracts document 
+          text, performs semantic chunking, and applies dense transformer embeddings alongside a goal-aware contextual 
+          classification engine. It accurately separates transient intermediate actions from terminal goals, traces chronological 
+          multi-phase emotional trajectories (Beginning &rarr; Middle &rarr; Peak &rarr; Ending), reveals latent psychological 
+          contrasts, generates strictly source-grounded summaries, and provides tailored empathetic response scripts.
+        </p>
+
+        <h3 class="section-heading">2. Introduction</h3>
+        <p class="para-text">
+          In customer support, healthcare consultation, human resources, and academic administration, critical decisions depend on 
+          comprehending the authentic intentions and emotional journeys of individuals from narrative documents. Traditional search 
+          systems and keyword classifiers generally evaluate isolated words and fail when texts contain conflicting emotional 
+          transitions (such as initial anxiety resolving into relief) or when formal politeness masks underlying frustration. The 
+          proposed system addresses this problem by combining PDF text extraction, natural language processing, semantic embeddings, 
+          transformer models, and contextual trajectory modeling to provide deep, actionable document comprehension.
+        </p>
+
+        <h3 class="section-heading">3. Problem Statement</h3>
+        <p class="para-text">
+          Users and decision-makers face cognitive fatigue when manually reading lengthy reviews, grievance letters, and medical case 
+          histories. Existing automated classifiers rely on shallow keyword matching, suffer from cross-document state contamination, 
+          and cannot distinguish surface politeness from latent emotional concerns. The system therefore aims to analyze the full 
+          contextual flow of entire documents, identify true terminal intent, map multi-phase emotional trajectories, detect hidden 
+          psychological states, and synthesize grounded summaries in under 30 seconds.
+        </p>
+
+        <h3 class="section-heading">4. Objectives</h3>
+        <ul class="bullet-list">
+          <li>Develop a web-based Hidden Emotion &amp; Intent Detection system for long documents.</li>
+          <li>Allow users to upload, manage, and process PDF, DOCX, TXT, and pasted text narratives.</li>
+          <li>Extract clean text and structural segment information from multi-page documents.</li>
+          <li>Perform semantic chunking and sentence boundary detection to preserve narrative context.</li>
+          <li>Trace chronological emotional progressions across distinct document phases.</li>
+          <li>Identify terminal global intent by distinguishing intermediate actions from final objectives.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ==================== PAGE 2 ==================== -->
+    <div class="page">
+      <div class="border-frame">
+        <ul class="bullet-list" style="margin-top: 0;">
+          <li>Detect latent psychological states and hidden emotions behind formal language.</li>
+          <li>Synthesize hallucination-free, source-grounded executive summaries ("What Happened").</li>
+          <li>Generate automated, empathetic de-escalation response scripts for care coordination.</li>
+          <li>Provide interactive visual analytics with dark and light theme support.</li>
+        </ul>
+
+        <h3 class="section-heading">5. Proposed System</h3>
+        <p class="para-text">
+          The proposed system is a FastAPI and Vanilla JavaScript web application. Its main workflow is:<br/>
+          <span class="wf-highlight">
+            Document Ingestion &rarr; Text Preprocessing &rarr; Semantic Chunking &rarr; Dense Vector Embeddings &rarr; 
+            Contextual Intent Tracking &rarr; Emotion Trajectory Modeling &rarr; Latent Hidden Emotion Inference &rarr; 
+            Grounded Summary Synthesis &rarr; Empathetic Response Generation &rarr; Visual Dashboard + Report Export.
+          </span>
+        </p>
+        <p class="para-text">
+          The system allows users to upload documents or enter text narratives in various domains. It extracts and cleans the text, 
+          divides it into semantic chunks with overlap windowing, computes dense vector representations, and evaluates both local 
+          chunk-level and global document-level patterns. It reconstructs the emotional flow from inception to resolution and presents 
+          the most relevant, non-contaminated analysis on an interactive dashboard.
+        </p>
+
+        <h3 class="section-heading">6. Algorithms and Methods Used</h3>
+        <p class="para-text" style="margin-bottom: 2pt;">The main algorithms and methods are:</p>
+        <ul class="bullet-list">
+          <li><b>Semantic Text Chunking:</b> Divides lengthy documents into contextual units while preserving inter-sentence narrative relationships.</li>
+          <li><b>Dense Vector Embeddings (all-MiniLM-L6-v2):</b> Converts text chunks into dense semantic vector representations for similarity matching.</li>
+          <li><b>Cosine Similarity:</b> Measures semantic proximity between document content and domain intent definitions.</li>
+          <li><b>Hierarchical Goal-Aware Intent Tracking:</b> Separates transient intermediate actions from terminal document goals.</li>
+          <li><b>Multi-Phase Chronological Emotion Modeling:</b> Reconstructs emotional state progression across temporal phases (Beginning, Middle, Peak, Ending).</li>
+          <li><b>Psychological Contrast &amp; Latent State Inference:</b> Detects discrepancies between explicit lexical tone and latent psychological states.</li>
+          <li><b>Centroid-Based Extractive Ranking:</b> Computes document centroid embeddings to extract central supporting sentences without hallucination.</li>
+          <li><b>Template-Based NLG:</b> Generates grounded executive summaries and personalized empathetic response scripts.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ==================== PAGE 3 ==================== -->
+    <div class="page">
+      <div class="border-frame">
+        <h3 class="section-heading" style="margin-top: 0;">7. Tools and Technologies</h3>
+        <ul class="bullet-list">
+          <li><b>Programming Language:</b> Python 3.10+</li>
+          <li><b>Backend Framework:</b> FastAPI, Uvicorn (ASGI)</li>
+          <li><b>Frontend:</b> HTML5, CSS3 (Glassmorphism UI), JavaScript (ES6+), Bootstrap 5</li>
+          <li><b>Natural Language Processing:</b> Hugging Face Transformers, PyTorch, Sentence-Transformers</li>
+          <li><b>Vector Embeddings &amp; Similarity:</b> all-MiniLM-L6-v2, Cosine Similarity</li>
+          <li><b>Document Processing:</b> PyMuPDF, pdfplumber, python-docx</li>
+          <li><b>Text Processing:</b> NLTK Preprocessing, Semantic Chunking, Regex</li>
+          <li><b>Database &amp; Storage:</b> MongoDB (Motor async) with local JSON failover engine</li>
+          <li><b>Authentication &amp; Security:</b> JWT (JSON Web Tokens), OAuth2 password hashing</li>
+          <li><b>Data Visualization:</b> Chart.js, FontAwesome 6</li>
+          <li><b>Development Environment:</b> Visual Studio Code</li>
+          <li><b>Version Control:</b> Git / GitHub</li>
+        </ul>
+
+        <h3 class="section-heading">8. Conclusion</h3>
+        <p class="para-text">
+          The <b>Hidden Emotion &amp; Intent Detection from Long Documents using NLP</b> system provides an intelligent, reliable 
+          solution for comprehending complex human narratives across English text documents. By combining document text extraction, 
+          semantic chunking, dense vector embeddings, hierarchical goal-tracking, multi-phase emotional trajectory modeling, 
+          and grounded summary synthesis, the system empowers decision-makers to comprehend long documents in under 30 seconds. 
+          The integration of latent emotion detection and automated empathetic response generation bridges the gap between raw textual 
+          information and actionable human understanding across medical, academic, financial, and enterprise environments.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

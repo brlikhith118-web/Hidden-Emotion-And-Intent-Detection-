@@ -1,0 +1,6 @@
+{
+  "name": "SentientDoc - Hidden Emotion & Intent Dashboard",
+  "description": "Advanced NLP analytics dashboard visualizing data trends, psychological contrast, emotional trajectories, and user engagement metrics from long-form documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
